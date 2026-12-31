@@ -66,7 +66,83 @@ Report data errors and package problems as [issues](https://github.com/KMueller-
 We release a new version every quarter. The release schedule and the notes for all past releases are on the [releases page](https://www.globalmacrodata.com/releases.html) and under [GitHub Releases](https://github.com/KMueller-Lab/Global-Macro-Database/releases).
 
 <!-- GMD:CURRENT_RELEASE:BEGIN -->
-## Version 2026_09 – Current
+## Version 2026_12 – Current
+
+### Overview
+
+The 2026_12 release makes several important changes to the GMD. Apart from adding new historical sources and many improvements to the quality of the data, three are particularly worth emphasizing. 
+
+First, a new set of variables converts local currency values to US dollars based on *conversion rates* instead of the official USD exchange rate. This leads to much more reasonable shares of individual countries in total world GDP or trade. For the 2026_12 release, we have kept the naming such that `nGDP_USD` is still based on the official rate, while `nGDP_USD_conv` uses the conversion factor. We plan to change this in the 2027_03 release, given that the version based on a conversion rate is much more useful for almost all applications. 
+
+Second, we completely overhauled the way government revenues, expenditures, and the budget balance are spliced. Specifically, we are now using sources in a way that makes the spliced values much more internally consistent, and further introduced a balancing algorithm that adjusts the revenue and expenditure numbers such that they precisely add up to deficits or surpluses. 
+
+Third, shares of consumption, investment, or trade in GDP are now directly derived within a given source, rather than constructed by dividing the spliced series on these variables by the spliced nominal GDP we construct. The result is more reliable ratios, and we are working on improving the methods used to calculate long-run individual series and derived values such as ratios.
+
+All of these issues are areas we are currently building further improvements for, which will come up over the next several releases. Overall, the 2026_12 release covers 239 countries and 47 variables from 1086 to 2031.
+
+### New citation
+
+We are excited to release an entirely overhauled version of the original research paper introducing the GMD. As a result, we would like to ask users to please cite the GMD as follows:
+
+- Müller, K., Xu, C., and Lehbib, M. (2026). *The Very Long-Run Costs of Financial Crises*. Working Paper.
+
+This new paper subsumes and replaces "The Global Macro Database: A New International Macroeconomic Dataset" (NBER Working Paper No. 33714).
+
+### New variables in US dollars
+
+- We add eleven variables converted at the rates the United Nations and the World Bank use for GDP: `nGDP_USD_conv`, `rGDP_USD_conv`, `rGDP_pc_USD_conv`, `cons_USD_conv`, `hcons_USD_conv`, `gcons_USD_conv`, `inv_USD_conv`, `finv_USD_conv`, `exports_USD_conv`, `imports_USD_conv` and `CA_USD_conv`, and the rate itself as `USDfx_conv`.
+- Before 1970, the rate uses the Penn World Table's estimated exchange rates and, where a country had several official rates, the World Bank's price adjusted rate, for example for Poland and Hungary in the 1950s and 1960s.
+- The existing `_USD` variables still use the official rate. From the 2027_03 release onwards, the `_USD` variables will use the conversion rate, and the values at the official rate will move to new variables ending in `_USD_official`. `USDfx` remains the official exchange rate.
+
+### Government finances
+
+- **Consistent budgets:** revenue minus spending now equals the budget balance for central government, general government and the combined series.
+- **One source for all three:** where a source reports revenue and spending but no balance, its balance is now revenue minus spending, so revenue, spending and the balance come from the same source wherever possible.
+- **Headline series before general government data start:** where only data on the central government exist, the combined series now add the percentage point gap between general and central government ratios relative to GDP in the first year where both overlap. This avoids some implausible values.
+- **Smoother splicing between sources:** sources are now spliced using overlapping data two years before and after a change in sources, such that one unusual year no longer shifts a whole series.
+
+### Forecasts marked in the data
+
+We now more clearly indicate which values are forecasts. Each variable's own file has a column `forecast`, and the combined file has a column `forecast_<variable>` beside each variable, where 1 marks a forecast and 0 a reported value. A value counts as a forecast when it comes from a source's projections, such as the IMF World Economic Outlook. For government debt and other series that are reported with a substantial lag, forecasts can start several years before the current year.
+
+### New sources
+
+- **Bank of Canada**: broad money (M2) from 2021.
+- **Díaz, Lüders and Wagner** (Chile): unemployment from 1833, the real effective exchange rate from 1810 and consumption for 1940–1950.
+- **Statistics Finland**: total, household and government consumption for 1860–1949.
+- **INSEE** (France): general government accounts from 1949.
+- **Hoffmann** (Germany): household and government consumption from 1850.
+- **Koutentakis** (Greece): central government revenue for 1833–1939, excluding loans.
+- **Ministry of Finance of Japan**: central government accounts for 1896–1936.
+- **Statistics Bureau of Japan**: population from 1872 on today's territory, including Okinawa.
+- **New Zealand Official Yearbook**: central government accounts in the two world wars.
+- **Official Yearbook of the Commonwealth of Australia**: general government debt for 1901–1988.
+- **Central Bank of Nigeria** and **IBGE** (Brazil): central government accounts.
+- **Prados de la Escosura** (Spain): revised nominal GDP for 1850–1959.
+- **Ministry of Finance of Taiwan**: central government accounts for 1981–1999.
+- **Bank of England**: broad money (M2) for 1982–2025.
+- **Bureau of Economic Analysis** (United States): general government accounts from 1929.
+- **De Corso** (Venezuela): household and government consumption for 1830–1949.
+- **IMF Government Finance Statistics**: government spending from the cash accounts.
+- **ECLAC**: central government accounts from its table of government operations.
+
+### Data quality
+
+- **Central and general government:** historical IMF data are now assigned to central or general government using the IMF's own classification.
+- **Shares of GDP:** the shares of consumption, investment, exports and imports now use each source's own GDP rather than the spliced GMD series, such that changes in the underlying sources do not affect these ratios.
+- **Government revenue:** revenue now excludes borrowing, aid and debt relief for a few sources that previously included them.
+- **Money:** broad money in about 50 countries now follows the sources' definitions of `M2` and `M3`.
+- **Bolivia and Uruguay:** `M2` now covers money in the national currency only. Money including dollar deposits is in `M3`.
+- **Exchange rates:** where no source quotes an official rate, small territories and colonial era years now use the anchor currency's rate at the legal parity, for example the Falkland pound at par with sterling. This adds about 3,800 exchange rate years in 97 places, and dollar values for GDP and trade in those years.
+- **Territory:** France's population now includes the overseas departments throughout.
+- **Improved data quality** (thanks to Joseph Francis and Spilios Dimakopoulos): currency units, exchange rates, crisis indicators, current accounts, government budgets and real GDP in many countries, for example Bulgaria's GDP, Korea's historical series and the war years in Greece and New Zealand.
+
+### Acknowledgements
+
+We thank everyone who sent corrections and suggested improvements.
+
+
+## Version 2026_09
 
 
 ### Overview
