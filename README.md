@@ -8,11 +8,11 @@
 
 [Link to paper 📄](https://www.globalmacrodata.com/research-paper.html)
 
-This repository complements our paper, **Müller, Xu, Lehbib, and Chen (2025)**, which introduces a panel dataset of **46 core macroeconomic variables (provided as 77 harmonized series) across 239 countries** from historical records beginning in the year **1086** until **2025**, including projections through the year **2031**.
+This repository complements our paper, **Müller, Xu, and Lehbib (2026)**, which introduces a panel dataset of **47 core macroeconomic variables (provided as 78 harmonized series) across 239 countries** from historical records beginning in the year **1086** until **2025**, including projections through the year **2031**.
 
 ## Features
 
-- **Coverage**: Combines **167 sources**, from international organizations such as the IMF, World Bank, and OECD to historical datasets.
+- **Coverage**: Combines **187 sources**, from international organizations such as the IMF, World Bank, and OECD to historical datasets.
 - **Variables**: National accounts, consumption, investment, trade, prices, government finances, interest rates, employment, and financial crises.
 - **Source prioritization**: Country-specific sources take priority over international aggregators, for both historical depth and accuracy.
 - **Harmonized data**: All data is cleaned, spliced, and chainlinked for consistent cross-country comparison.
@@ -39,7 +39,7 @@ pip install global_macro_data
 
 ```python
 from global_macro_data import gmd
-df = gmd(version="2026_09", country=["USA", "CHN"], variables=["rGDP", "CPI"])
+df = gmd(version="2026_12", country=["USA", "CHN"], variables=["rGDP", "CPI"])
 ```
 
 **R package:**
@@ -48,7 +48,7 @@ df = gmd(version="2026_09", country=["USA", "CHN"], variables=["rGDP", "CPI"])
 install.packages("devtools")
 devtools::install_github("KMueller-Lab/Global-Macro-Database-R")
 library(globalmacrodata)
-df <- gmd(version = "2026_09", country = c("USA", "CHN"), variables = c("rGDP", "CPI"))
+df <- gmd(version = "2026_12", country = c("USA", "CHN"), variables = c("rGDP", "CPI"))
 ```
 
 **MATLAB and Julia:** see the [MATLAB](https://github.com/KMueller-Lab/Global-Macro-Database-Matlab) and [Julia](https://github.com/KMueller-Lab/Global-Macro-Database-Julia) packages.
@@ -188,17 +188,11 @@ We thank everyone who reported errors and suggested improvements.
 Please cite the dataset as:
 
 ```bibtex
-@techreport{GMD2025,
-  title = {The Global Macro Database: A New International Macroeconomic Dataset},
-  author = {M{\"u}ller, Karsten and Xu, Chenzi and Lehbib, Mohamed and Chen, Ziliang},
-  institution = {National Bureau of Economic Research},
-  type = {Working Paper},
-  series = {Working Paper Series},
-  number = {33714},
-  year = {2025},
-  month = {April},
-  doi = {10.3386/w33714},
-  URL = {http://www.nber.org/papers/w33714},
+@techreport{MuellerXuLehbib2026,
+  title  = {The Very Long-Run Costs of Financial Crises},
+  author = {M{\"u}ller, Karsten and Xu, Chenzi and Lehbib, Mohamed},
+  year   = {2026},
+  note   = {Working paper}
 }
 ```
 
