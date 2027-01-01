@@ -1,68 +1,93 @@
-﻿variable,units,definition
-CA,millions of LC,Current account
-CA_USD,millions of USD,Current account in USD
-CA_GDP,in %,Current account in percent of GDP
-cbrate,in %,Central bank policy rate
-cons_USD,millions of LC,Final consumption in USD
-cons,millions of LC,Final consumption
-cons_GDP,in %,Final consumption in percent of GDP
-CPI,"index, 2010 = 100",Consumer price index
-deflator,Ratio,GDP deflator
-exports,millions of LC,Exports
-exports_GDP,in %,Exports in percent of GDP
-exports_USD,millions of USD,Exports in USD
-finv_USD,millions of USD,Gross fixed capital formation in USD
-finv,millions of LC,Gross fixed capital formation
-finv_GDP,in %,Gross fixed capital formation in percent of GDP
-HPI,"index, 2010 = 100",House price index
-imports_GDP,in %,Imports in percent of GDP
-imports,millions of LC,Imports
-imports_USD,millions of USD,Imports in USD
-infl,in %,Inflation
-inv_GDP,in %,Gross capital formation in percent of GDP
-inv,millions of LC,Gross capital formation
-inv_USD,millions of USD,Gross capital formation in USD
-ltrate,in %,Long-term interest rate 
-M0,millions of LC,M0
-M1,millions of LC,M1
-M2,millions of LC,M2
-M3,millions of LC,M3
-M4,millions of LC,M4
-nGDP_USD,millions of USD,Nominal GDP
-nGDP,millions of LC,Nominal GDP
-pop,millions,Population
-REER,"index, 2010 = 100",Real effective exchange rate
-rGDP,millions of LC,Real GDP
-rGDP_pc,LCU per capita,Real GDP per capita
-rGDP_USD,millions of USD,Real GDP in USD
-strate,in %,Short-term interest rate
-unemp,in %,Unemployment rate
-USDfx,1 USD in LC,USD exchange rate
-BankingCrisis,Dummy,Banking crisis dummy
-SovDebtCrisis,Dummy,Sovereign debt crisis dummy
-CurrencyCrisis,Dummy,Currency crisis dummy
-cgovdebt,millions of LC,Central government debt
-cgovdebt_GDP,in %,Central government debt in percent of GDP
-cgovdef,millions of LC,Central government deficit
-cgovdef_GDP,in %,Central government deficit in percent of GDP
-cgovexp,millions of LC,Central government expenditure
-cgovexp_GDP,in %,Central government expenditure in percent of GDP
-cgovrev,millions of LC,Central government revenue
-cgovrev_GDP,in %,Central government revenue in percent of GDP
-cgovtax,millions of LC,Central government tax revenue
-cgovtax_GDP,in %,Central government tax revenue in percent of GDP
-gen_govdebt,millions of LC,General government debt
-gen_govdebt_GDP,in %,General government debt in percent of GDP
-gen_govdef,millions of LC,General government deficit
-gen_govdef_GDP,in %,General government deficit in percent of GDP
-gen_govexp,millions of LC,General government expenditure
-gen_govexp_GDP,in %,General government expenditure in percent of GDP
-gen_govrev,millions of LC,General government revenue
-gen_govrev_GDP,in %,General government revenue in percent of GDP
-gen_govtax,millions of LC,General government tax revenue
-gen_govtax_GDP,in %,General government tax revenue in percent of GDP
-govrev,millions of LC,Consolidated Government Revenue
-govexp,millions of LC,Consolidated Government Expenditure
-govtax,millions of LC,Consolidated Government Tax Revenue
-govdef_GDP,in %,Consolidated Government Deficit in percent of GDP
-govdebt_GDP,in %,Consolidated Government Debt to in percent of GDP
+variables,units,definition,label
+CA,millions of LC,The Current Account balance is the trade balance plus net factor income.,Current account
+CA_USD,millions of USD,The Current Account balance is the trade balance plus net factor income.,Current account in USD
+CA_GDP,in %,The Current Account balance is the trade balance plus net factor income.,Current account in percent of GDP
+cbrate,in %,Central Bank Policy Rate is the rate that is used by central bank to implement or signal its monetary policy stance.,Central bank policy rate
+cons_USD,millions of USD,Total final consumption expenditure (household + government) in USD.,Total consumption in USD
+cons,millions of LC,Total final consumption expenditure (household + government).,Total consumption
+cons_GDP,in %,Total final consumption expenditure as percent of GDP.,Total consumption in percent of GDP
+hcons,millions of LC,Household final consumption expenditure (SNA P31). Covers spending by households and NPISH on goods and services.,Household consumption
+hcons_GDP,in %,Household final consumption expenditure as percent of GDP.,Household consumption in percent of GDP
+hcons_USD,millions of USD,Household final consumption expenditure in USD.,Household consumption in USD
+gcons,millions of LC,Government final consumption expenditure (SNA P3G). Covers spending by general government on goods and services.,Government consumption
+gcons_GDP,in %,Government final consumption expenditure as percent of GDP.,Government consumption in percent of GDP
+gcons_USD,millions of USD,Government final consumption expenditure in USD.,Government consumption in USD
+CPI,"index, 2015 = 100",Consumer Price Index is an economic indicator that measures the change over time of the prices of consumer goods and services acquired by households.,Consumer price index
+deflator,Ratio,Deflator represents a statistical tool used to adjust GDP from nominal to constant prices.,GDP deflator
+exports,millions of LC,"Exports of goods and services represent the value of all goods and other market services provided to the rest of the world. Where no goods-and-services source covers a period, goods-only trade fills it, scaled to the goods-and-services level where the two meet; each such value is marked concept goods.",Exports
+exports_GDP,in %,Exports of goods and services represent the value of all goods and other market services provided to the rest of the world.,Exports in percent of GDP
+exports_USD,millions of USD,"Exports of goods and services represent the value of all goods and other market services provided to the rest of the world. Where no goods-and-services source covers a period, goods-only trade fills it, scaled to the goods-and-services level where the two meet; each such value is marked concept goods.",Exports in USD
+finv_USD,millions of USD,"Gross Fixed Capital Formation is measured by the total value of a producer's acquisitions, less disposals of fixed assets during the accounting period, plus certain additions to the value of non-produced assets.",Gross fixed capital formation in USD
+finv,millions of LC,"Gross Fixed Capital Formation is measured by the total value of a producer's acquisitions, less disposals of fixed assets during the accounting period, plus certain additions to the value of non-produced assets.",Gross fixed capital formation
+finv_GDP,in %,"Gross Fixed Capital Formation is measured by the total value of a producer's acquisitions, less disposals of fixed assets during the accounting period, plus certain additions to the value of non-produced assets.",Gross fixed capital formation in percent of GDP
+HPI,"index, 2015 = 100",House Prices Index measures the rate at which the prices of residential properties are changing over time.,House price index
+rHPI,"index, 2015 = 100",Real House Prices Index measures the rate at which residential property prices are changing over time after adjusting for consumer prices.,Real house price index
+imports_GDP,in %,Imports of goods and services represent the value of all goods and other market services received from the rest of the world.,Imports in percent of GDP
+imports,millions of LC,"Imports of goods and services represent the value of all goods and other market services received from the rest of the world. Where no goods-and-services source covers a period, goods-only trade fills it, scaled to the goods-and-services level where the two meet; each such value is marked concept goods.",Imports
+imports_USD,millions of USD,"Imports of goods and services represent the value of all goods and other market services received from the rest of the world. Where no goods-and-services source covers a period, goods-only trade fills it, scaled to the goods-and-services level where the two meet; each such value is marked concept goods.",Imports in USD
+infl,in %,Inflation is the year-on-year percent change in the consumer price index: against the previous year for annual data and against the same quarter or month a year earlier for quarterly and monthly data.,Inflation
+inv_GDP,in %,Investment represented by Gross Capital Formation which is equal to the sum of fixed capital formation and changes in inventories.,Gross capital formation in percent of GDP
+inv,millions of LC,Investment represented by Gross Capital Formation which is equal to the sum of fixed capital formation and changes in inventories.,Gross capital formation
+inv_USD,millions of USD,Investment represented by Gross Capital Formation which is equal to the sum of fixed capital formation and changes in inventories.,Gross capital formation in USD
+ltrate,in %,Long-term Interest Rate. Usually the yield on 10-year government bonds.,Long-term interest rate 
+M0,millions of LC,Total currency in circulation.,M0
+M1,millions of LC,Demand deposits in addition to M0.,M1
+M2,millions of LC,Time deposits in addition to M1.,M2
+M3,millions of LC,Largest aggregate and refers to M2 in addition to money market instruments and other securities.,M3
+M4,millions of LC,Largest aggregate and refers to M3 in addition to other long-term financial instruments,M4
+nGDP_USD,millions of USD,Nominal Gross Domestic Product represents the total value of final goods and services produced within a country at market prices in local currency units.,Nominal GDP in USD
+nGDP,millions of LC,Nominal Gross Domestic Product represents the total value of final goods and services produced within a country at market prices in local currency units.,Nominal GDP
+pop,millions,Population represents the number of inhabitants of a given area on 1 January of the year in question.,Population
+REER,"index, 2015 = 100",Real Effective Exchange Rate is A broad summary measure of the prices of one country's goods and services relative to the prices of goods and services in that country's trading partners.,Real effective exchange rate
+rGDP,"millions of LC, constant 2015 prices",Real Gross Domestic Product represents the total value of final goods and services produced within a country at constant prices in local currency units.,Real GDP
+rGDP_pc_USD,"USD, constant 2015 prices",Real Gross Domestic Product Per Capita represents real GDP divided by the population,Real GDP per capita
+rGDP_pc_USD_conv,"USD, constant 2015 prices",Real GDP per capita in constant base-year US dollars at the GDP conversion rate of the base year: rGDP_USD_conv divided by the population.,"Real GDP per capita in USD, GDP conversion rate"
+rGDP_pc,"LCU, constant 2015 prices",Real Gross Domestic Product Per Capita represents real GDP divided by the population,Real GDP per capita
+rGDP_USD,"millions of USD, constant 2015 prices",Real Gross Domestic Product represents the total value of final goods and services produced within a country at constant 2015 prices in US dollars. The 2015 level is converted at the 2015 official exchange rate and extended with real GDP growth.,Real GDP in USD
+rGDP_USD_conv,"millions of USD, constant 2015 prices","Real GDP in constant base-year US dollars at the GDP conversion rate (USDfx_conv) of the base year instead of the official exchange rate. It equals rGDP_USD times one factor per country, so its growth rates are those of rGDP_USD.","Real GDP in USD, GDP conversion rate"
+strate,in %,Short-Term Interest Rate. Usually 3 months but less than one year.,Short-term interest rate
+unemp,in %,Unemployment Rate is the percentage of the labor force that is looking for a job.   ,Unemployment rate
+USDfx,1 USD in LC,"Official exchange rate of the local currency against the United States Dollar. In a multiple-rate regime, the official rate; the market rate is USDfx_market (data/helpers/concepts/series/fx.csv).",USD exchange rate
+USDfx_conv,1 USD in LC,"GDP conversion rate of the local currency against the US dollar, used for the variables ending in _USD_conv: the United Nations GDP conversion rate from 1970 (the World Bank rate where the UN has none), the official rate before 1970 or where neither exists, and after the last UN year the official rate adjusted by its gap to the conversion rate in that year.",GDP conversion rate
+nGDP_USD_conv,millions of USD,Value of nominal GDP in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Nominal GDP in USD, GDP conversion rate"
+exports_USD_conv,millions of USD,Value of exports in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Exports in USD, GDP conversion rate"
+imports_USD_conv,millions of USD,Value of imports in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Imports in USD, GDP conversion rate"
+CA_USD_conv,millions of USD,Value of the current account in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Current account in USD, GDP conversion rate"
+inv_USD_conv,millions of USD,Value of gross capital formation in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Gross capital formation in USD, GDP conversion rate"
+finv_USD_conv,millions of USD,Value of gross fixed capital formation in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Gross fixed capital formation in USD, GDP conversion rate"
+cons_USD_conv,millions of USD,Value of total consumption in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Total consumption in USD, GDP conversion rate"
+hcons_USD_conv,millions of USD,Value of household consumption in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Household consumption in USD, GDP conversion rate"
+gcons_USD_conv,millions of USD,Value of government consumption in US dollars at the GDP conversion rate (USDfx_conv) instead of the official exchange rate. See USDfx_conv for how the rate is built.,"Government consumption in USD, GDP conversion rate"
+BankingCrisis,Dummy,,Banking crisis
+SovDebtCrisis,Dummy,,Sovereign debt crisis
+CurrencyCrisis,Dummy,,Currency crisis
+cgovdebt,millions of LC,,Central government debt
+cgovdebt_GDP,in %,,Central government debt in percent of GDP
+cgovdef,millions of LC,Total deficit represents the government total deficit ,Central government deficit
+cgovdef_GDP,in %,,Central government deficit in percent of GDP
+cgovexp,millions of LC,Government Expenditure is the sum of expense and the net investment in nonfinancial assets and is presented as an additional aggregate in the Statement of Operations.,Central government expenditure
+cgovexp_GDP,in %,Government Expenditure is the sum of expense and the net investment in nonfinancial assets and is presented as an additional aggregate in the Statement of Operations.,Central government expenditure in percent of GDP
+cgovrev,millions of LC,"Government Revenue is an increase in net worth resulting from a transaction. Revenue transactions, as defined in GFS, have counterpart entries either in an increase in assets or in a decrease in liabilities, thereby increasing net worth. ",Central government revenue
+cgovrev_GDP,in %,"Government Revenue is an increase in net worth resulting from a transaction. Revenue transactions, as defined in GFS, have counterpart entries either in an increase in assets or in a decrease in liabilities, thereby increasing net worth. ",Central government revenue in percent of GDP
+cgovtax,millions of LC,"Government Taxes are compulsory, unrequited amounts receivable by government units from institutional units.",Central government tax revenue
+cgovtax_GDP,in %,"Government Taxes are compulsory, unrequited amounts receivable by government units from institutional units.",Central government tax revenue in percent of GDP
+gen_govdebt,millions of LC,,General government debt
+gen_govdebt_GDP,in %,,General government debt in percent of GDP
+gen_govdef,millions of LC,,General government deficit
+gen_govdef_GDP,in %,,General government deficit in percent of GDP
+gen_govexp,millions of LC,Government Expenditure is the sum of expense and the net investment in nonfinancial assets and is presented as an additional aggregate in the Statement of Operations.,General government expenditure
+gen_govexp_GDP,in %,Government Expenditure is the sum of expense and the net investment in nonfinancial assets and is presented as an additional aggregate in the Statement of Operations.,General government expenditure in percent of GDP
+gen_govrev,millions of LC,"Government Revenue is an increase in net worth resulting from a transaction. Revenue transactions, as defined in GFS, have counterpart entries either in an increase in assets or in a decrease in liabilities, thereby increasing net worth. ",General government revenue
+gen_govrev_GDP,in %,"Government Revenue is an increase in net worth resulting from a transaction. Revenue transactions, as defined in GFS, have counterpart entries either in an increase in assets or in a decrease in liabilities, thereby increasing net worth. ",General government revenue in percent of GDP
+gen_govtax,millions of LC,"Government Taxes are compulsory, unrequited amounts receivable by government units from institutional units.",General government tax revenue
+gen_govtax_GDP,in %,"Government Taxes are compulsory, unrequited amounts receivable by government units from institutional units.",General government tax revenue in percent of GDP
+govrev_GDP,in %,"Government Revenue is an increase in net worth resulting from a transaction. Revenue transactions, as defined in GFS, have counterpart entries either in an increase in assets or in a decrease in liabilities, thereby increasing net worth. ",Combined government revenue in percent of GDP
+govexp_GDP,in %,Government Expenditure is the sum of expense and the net investment in nonfinancial assets and is presented as an additional aggregate in the Statement of Operations.,Combined government expenditure in percent of GDP
+govtax_GDP,in %,"Government Taxes are compulsory, unrequited amounts receivable by government units from institutional units.",Combined government tax revenue in percent of GDP
+govdef_GDP,in %,,Combined government deficit in percent of GDP
+govdebt_GDP,in %,,Combined government debt in percent of GDP
+govrev,millions of LC,"Government Revenue is an increase in net worth resulting from a transaction. Revenue transactions, as defined in GFS, have counterpart entries either in an increase in assets or in a decrease in liabilities, thereby increasing net worth. ",Combined government revenue
+govexp,millions of LC,Government Expenditure is the sum of expense and the net investment in nonfinancial assets and is presented as an additional aggregate in the Statement of Operations.,Combined government expenditure
+govtax,millions of LC,"Government Taxes are compulsory, unrequited amounts receivable by government units from institutional units.",Combined government tax revenue
+govdef,millions of LC,,Combined government deficit
+govdebt,millions of LC,,Combined government debt
